@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather UI</title>
+<link rel="stylesheet" href="css/weather.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h2>Weather App</h2>
+    <button onclick="toggleMode()">Toggle Mode</button>
+</div>
+
+<div class="search-section">
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <button onclick="searchCity()">Search</button>
+    <button class="aqi-btn" onclick="openAQI()">AQI</button>
+</div>
+
+<div class="main">
+    <div>
+        <div id="icon">☀️</div>
+        <div class="big-temp" id="temperature">28°C</div>
+        <div id="details"></div>
+    </div>
+    <div style="text-align:right">
+        <h2 id="cityName"></h2>
+        <div id="dayName"></div>
+        <div id="condition"></div>
+    </div>
+</div>
+
+<div class="tabs">
+    <div class="active-tab" onclick="changeTab('temp',this)">Temperature</div>
+    <div onclick="changeTab('precip',this)">Precipitation</div>
+    <div onclick="changeTab('wind',this)">Wind</div>
+</div>
+
+<canvas id="graphCanvas"></canvas>
+<div class="days" id="daysContainer"></div>
+
+</div>
+
+<script src="js/weather.js"></script>
+</body>
+</html>

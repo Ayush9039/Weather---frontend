@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AQI Premium</title>
+<link rel="stylesheet" href="css/aqi.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <div class="nav-buttons">
+        <!-- FIXED lowercase weather.html -->
+        <button onclick="window.location.href='weather.html'">Weather</button>
+        <button class="active-nav">AQI</button>
+    </div>
+</div>
+
+<div class="search-section">
+    <input type="text" placeholder="Search city...">
+    <button>Search</button>
+</div>
+
+<div class="main">
+    <div>
+        <div style="font-size:30px;">🌫️</div>
+        <div class="big-aqi" id="aqiValue"></div>
+        <div>Air Quality Index (AQI) indicates pollution level.</div>
+    </div>
+    <div style="text-align:right">
+        <h2 id="cityName"></h2>
+        <div id="status"></div>
+    </div>
+</div>
+
+<canvas id="graphCanvas"></canvas>
+<div class="aqi-days" id="daysContainer"></div>
+
+</div>
+
+<script src="js/aqi.js"></script>
+</body>
+</html>
